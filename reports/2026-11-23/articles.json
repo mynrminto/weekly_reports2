@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-23",
+ "search": {"query": "(pediatric OR paediatric OR children OR childhood) AND (kidney disease OR nephrology OR nephrotic OR nephritis OR renal)", "datetype": "edat", "from": "2026/11/16", "to": "2026/11/23", "total_count": 163},
+ "selected": [
+  {"pmid": "43068128", "title": "Kidney-Alone Transplantation With siRNA Therapy in Primary Hyperoxaluria Type 1.", "journal": "Kidney Int Rep", "date": "2026-10-01", "type": "国際多施設 後ろ向き症例集積(11か国・38例)", "doi": "10.1016/j.ekir.2026.107117", "url": "https://pubmed.ncbi.nlm.nih.gov/43068128/", "one_line": "PH1でsiRNA(ルマシラン/ネドシラン)継続下の腎単独移植。1年移植腎生着95%、患者生存100%。", "take_home": ["siRNA治療の継続が確保できれば、肝腎同時移植ではなく腎単独移植が選択肢になり得る", "38例(小児約4割)で1年移植腎生着95%・患者生存100%、周術期/術後透析は約6割で使用", "前提は長期のsiRNA継続と専門施設での管理。後ろ向き症例集積で、長期成績は今後の課題"]},
+  {"pmid": "43056177", "title": "Metabolic Acidosis in Children with Glomerular Disease: Nephrotic Syndrome Study Network (NEPTUNE) and Cure Glomerulonephropathy (CureGN).", "journal": "Kidney360", "date": "2026-11-19", "type": "前向きコホート(NEPTUNE・CureGN、小児786例)の解析", "doi": "10.34067/KID.0000001464", "url": "https://pubmed.ncbi.nlm.nih.gov/43056177/", "one_line": "腎機能が保たれた糸球体疾患の小児でも代謝性アシドーシスは12%、持続例はeGFR低下が年4 ml/min/1.73m²速い。", "take_home": ["eGFR中央値97と腎機能が保たれた段階でも、重炭酸<22 mEq/Lは12%にみられた", "アシドーシスがある子のうちアルカリ療法を受けていたのは4%のみ", "持続するアシドーシスはeGFR低下が年約4.05速く、診断名や蛋白尿と独立(観察研究で因果は未確定)"]},
+  {"pmid": "43056420", "title": "Acute kidney injury and death in severe Plasmodium falciparum malaria: An individual patient data meta-analysis.", "journal": "PLoS Med", "date": "2026-11-19", "type": "個別患者データメタ解析(14研究・16,441例、84%が15歳未満)", "doi": "10.1371/journal.pmed.1004975", "url": "https://pubmed.ncbi.nlm.nih.gov/43056420/", "one_line": "重症マラリアのAKI基準は成人値基準で小児を取りこぼす。尿素>10 mmol/Lまたはクレアチニン>予測基準値の3倍を提案。", "take_home": ["現行のクレアチニン>265 μmol/Lは成人基準で、筋肉量の少ない小児のAKIを見逃しやすい", "入院時クレアチニンが年齢・体重予測基準値の3倍超(KDIGOステージ3相当)で死亡率>5%", "小児では尿素が予後と寄生虫量の指標として優れ、新基準で高リスク小児AKIを4〜8倍多く拾える"]}
+ ],
+ "not_selected_this_week": [
+  {"pmid": "43057679", "reason": "HSCT後TA-TMAへのエクリズマブ固定用量表の前向き検証。重要だが主に移植・血液領域で、補体治療は先週も扱ったため次回以降"},
+  {"pmid": "43045762", "reason": "CAKUTの母体・新生児リスク因子のメタ解析。主に観察研究の統合で、今週は介入・予後に直結する3本を優先"},
+  {"pmid": "43055938", "reason": "小児腎移植における膀胱管理のナラティブ・システマティックレビュー。仮説生成的な内容のため選外"},
+  {"pmid": "43065302", "reason": "ウガンダの重症マラリア小児の横紋筋融解。トピック3(マラリアAKI)と主題が重なるため選外"},
+  {"pmid": "43060532", "reason": "常染色体優性Alport症候群の一卵性双生児報告。抄録なし・症例レベルのため選外"}
+ ]
+}
