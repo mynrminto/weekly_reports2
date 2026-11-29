@@ -1,0 +1,16 @@
+{
+ "date":"2026-11-30",
+ "search":{"query":"(pediatric OR paediatric OR children OR childhood) AND (kidney disease OR nephrology OR nephrotic OR nephritis OR renal)","datetype":"edat","from":"2026/11/23","to":"2026/11/30","total_count":214},
+ "selected":[
+  {"pmid":"43102573","title":"Predictors of graft outcomes in pediatric donation after circulatory death kidney transplantation: a national registry analysis.","journal":"Pediatr Nephrol","date":"2026-11-27","type":"後ろ向き全国レジストリ解析(OPTN, 2000–2023年, 549例)","doi":"10.1007/s00467-026-07633-8","url":"https://pubmed.ncbi.nlm.nih.gov/43102573/","one_line":"小児DCD(心停止下)腎移植で、先行的移植と機械灌流がDGFを減らし、5年移植腎生着率は79.6%。","take_home":["先行的移植でDGFのオッズは約80%低下(OR 0.20)、DGF率は6.4% vs 24.1%","機械灌流はDGFを約半減(OR 0.48)し、移植腎喪失のハザードも低下(HR 0.62)","長期予後と関連したのはDGFではなく1年以内の急性拒絶(HR 1.82)。DBDとの直接比較はない点に注意"]},
+  {"pmid":"43107284","title":"Environmental Risk Factors Across the Phenotypic Spectrum of Congenital Anomalies of the Kidney and Urinary Tract.","journal":"Kidney Int Rep","date":"2027-01 (Vol 12(1):107162)","type":"症例対照研究(2コホート:CAKUT 2118例・対照2740例)＋既報2研究とのメタ解析","doi":"10.1016/j.ekir.2026.107162","url":"https://pubmed.ncbi.nlm.nih.gov/43107284/","one_line":"CAKUTの最大の危険因子は家族歴(aOR 4.6)。母体肥満・妊娠糖尿病・IVF/ICSIなども関連。","take_home":["CAKUTの家族歴が最も強い関連(aOR 4.6)で、遺伝的要因の大きさを示唆","母体の肥満(aOR 1.3)・妊娠糖尿病(1.5)・IVF/ICSIでの妊娠(1.6)・若年母体(1.4)が関連","質問票ベースの症例対照研究で因果は不明。一部の因子は表現型ごとに異なる"]},
+  {"pmid":"43092976","title":"Effect of Perioperative Glutamine Supplementation on Acute Kidney Injury in Infants Undergoing Elective Cardiac Surgery: A Randomized Controlled Trial.","journal":"Nutrients","date":"2026-11-19","type":"単施設・二重盲検・プラセボ対照RCT(94例, 3歳未満)","doi":"10.3390/nu18223859","url":"https://pubmed.ncbi.nlm.nih.gov/43092976/","one_line":"乳幼児の人工心肺下心臓手術で、周術期グルタミン静注がAKIを14.9% vs 40.4%に減らした(探索的)。","take_home":["術後72時間以内のKDIGO AKIは14.9% vs 40.4%と低下(p=0.010)","腹膜透析の必要(0% vs 12.8%)と利尿薬使用(6.4% vs 23.4%)も少なく、NGALも低値","ICU・入院期間に差はなく、単施設の探索的結果。多施設試験での確認が前提"]}
+ ],
+ "not_selected_this_week":[
+  {"pmid":"43106802","title":"Oral Liposomal vs Conventional Iron in Anemic Children With CKD 3-5 (RCT)","journal":"Kidney Med","reason":"主要評価項目(Hb変化)で有意差なし・単施設オープンラベル。次点"},
+  {"pmid":"43055592","title":"Serum Renin As a Prognostic Biomarker in Pediatric Sepsis-Associated AKI","journal":"Pediatr Crit Care Med","reason":"予後バイオマーカー研究で、AKI枠はRCTを優先"},
+  {"pmid":"43099995","title":"Outcomes After Pediatric En Bloc Kidney Transplantation","journal":"Pediatr Transplant","reason":"移植テーマがDCD論文と重複"},
+  {"pmid":"43071481","title":"KDIGO Summit on Genetics in Kidney Health: A United States Perspective","journal":"CJASN","reason":"米国視点の政策提言で小児特異的な新データなし"},
+  {"pmid":"43090911","title":"Preventive Strategies for AKI After Pediatric Cardiac Surgery: Network Meta-Analysis","journal":"J Clin Med","reason":"グルタミンRCTと主題が重複(台本内で文脈として言及)"}
+ ]
+}
