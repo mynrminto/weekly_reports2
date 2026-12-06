@@ -1,0 +1,19 @@
+{
+ "date":"2026-12-07",
+ "search":{"query":"(pediatric OR paediatric OR children OR childhood) AND (kidney disease OR nephrology OR nephrotic OR nephritis OR renal)","datetype":"edat","from":"2026/11/30","to":"2026/12/07","total_count":155},
+ "selected":[
+  {"pmid":"43117358","title":"Post-pandemic acute post-streptococcal glomerulonephritis is associated with a more severe clinical phenotype.","journal":"Eur J Pediatr","date":"2026-12-01","type":"単施設後ろ向きコホート(イタリア・100例・2011–2024)","doi":"10.1007/s00431-026-07694-9","url":"https://pubmed.ncbi.nlm.nih.gov/43117358/","one_line":"コロナ禍後に再増加した小児APSGNは、高血圧・ネフローゼ域蛋白尿・AKIが多く、回復も遅い“重い表現型”だった。","take_home":["パンデミック後のAPSGNは高年齢化し、高血圧・ネフローゼ域蛋白尿・AKIが有意に多く、C3もより低値","発症時のネフローゼ域蛋白尿はAKIの強い予測因子(OR 18.43)","短期的には全例完全回復したが回復は遅延。単施設・後ろ向きで長期予後は未評価"]},
+  {"pmid":"43137734","title":"Baseline serum anti-EpoR autoantibody levels are associated with subsequent development of kidney involvement in pediatric IgA vasculitis: a prospective cohort study.","journal":"Pediatr Nephrol","date":"2026-12-04","type":"単施設前向きコホート(トルコ・IgAV 65例＋対照30例・3–4年追跡)","doi":"10.1007/s00467-026-07650-7","url":"https://pubmed.ncbi.nlm.nih.gov/43137734/","one_line":"紫斑出現12–48時間以内の血清抗EpoR抗体高値が、その後のIgA血管炎腎炎の発症と独立して関連した。","take_home":["腎炎発症例は診断時の抗EpoR抗体が高値(約1212 vs 627 ng/L)","AUC 0.873、年齢・性別・炎症マーカー調整後もOR 2.38/SDと独立に関連","単施設・小規模の探索的結果。外部検証までは従来どおり尿検査による経過観察が基本"]},
+  {"pmid":"43108333","title":"Management and Outcomes of Urinary Tract Infection in Infants Under 3 Months of Age in Sweden-A Multicentre Study.","journal":"Acta Paediatr","date":"2026-11-29","type":"多施設後ろ向きコホート(スウェーデン4施設・542例)","doi":"10.1111/apa.70847","url":"https://pubmed.ncbi.nlm.nih.gov/43108333/","one_line":"生後90日未満の初回UTIで菌血症は5%(28日以内は11.4%)。安定した乳児では内服治療も選択肢となりうる。","take_home":["菌血症は全体5%、生後28日以内では11.4%。予測因子は低月齢・CRP高値・クレアチニン高値","58%が内服で開始。再入院は2.4%(内服3.5% vs 静注0.9%)だが長期転帰への悪影響なし","腎シンチ異常18%・CAKUT 13%・1年以内再発20%。治療後の腎尿路評価とフォローが重要"]}
+ ],
+ "not_selected_this_week":[
+  {"pmid":"43111525","reason":"健常小児の尿・血清腎バイオマーカーの年齢別基準値。有用だが基礎的データで次点"},
+  {"pmid":"43111528","reason":"NZの若年透析患者のメンタルヘルス(31例の横断調査)。重要テーマだが小規模で次点"},
+  {"pmid":"43122416","reason":"小児APDの遠隔モニタリング(後ろ向き54例)。主要臨床アウトカムに差なしで次点"},
+  {"pmid":"43141285","reason":"IgA血管炎の腎病変出現時期の系統的レビュー(Cureus)。IgAV枠を前向き研究に充てたため見送り"},
+  {"pmid":"43111524","reason":"小児ループス腎炎での血清・糸球体C4d。今週はIgAVの予測マーカー研究を優先"},
+  {"pmid":"43117439","reason":"IgA腎症の治療展望(成人試験からの教訓)。総説で新規データなし"},
+  {"pmid":"43132949","reason":"小児ECMOでのヘパリン量とAKI。観察的関連で因果不明、集中治療寄り"},
+  {"pmid":"43139223","reason":"GREB1L変異の一卵性双生児CAKUT不一致例。症例報告"}
+ ]
+}
